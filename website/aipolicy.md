@@ -101,6 +101,9 @@ Example:
   Assisted-by: Claude:claude-3-opus coccinelle sparse
 ```
 
+A "substantial" contribution is one that involves creative judgement.
+A typo correction, minor bug fix, or other change that would be identical no matter who or what wrote it, does not need AI disclosure.
+
 ## References
 
 Adapted from [Linux Kernel - AI Coding Assistants](https://docs.kernel.org/process/coding-assistants.html),
