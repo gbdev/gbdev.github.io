@@ -80,7 +80,7 @@ The human submitter is responsible for:
 
 ## Attribution
 
-When AI tools have meaningfully assisted in producing a contribution, it MUST be disclosed with an `Assisted-by` tag in the git commit message, in the following format:
+When AI tools have meaningfully assisted in producing a substantial contribution, it MUST be disclosed with an `Assisted-by` tag in the git commit message, in the following format:
 
 ```
   Assisted-by: AGENT_NAME:MODEL_VERSION [TOOL1] [TOOL2]
