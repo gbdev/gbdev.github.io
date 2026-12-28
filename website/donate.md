@@ -36,6 +36,16 @@ Sponsorships are evaluated on a case-to-case basis and only be accepted if we fe
 
 ## Bounties
 
+::: danger DO NOT SOLICIT PAID WORK
+
+We do not accept bounty proposals or unsolicited offers of paid work, including translations.
+
+Soliciting paid work will lead to a **permanent ban** from the gbdev organisation and automated reports to GitHub for spam and/or abuse.
+
+Our [AI policy](aipolicy.md) also forbids drive-by AI contributions and unattended AI interactions in issues, pull requests, comments, reviews and discussions.
+
+:::
+
 Sometimes, we may assign a bounty to an Issue. Labels such as `bounty-25$`, `bounty-50$`, `bounty-100$` are used to specify the amount. If you wish to work on a issue with a bounty attached, it's a good measure to comment on the issue asking for it to be assigned to you\*.
 
 If you send a Pull Request fixing that issue and this work gets merged, you will be able to claim the corresponding bounty.

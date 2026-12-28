@@ -35,6 +35,11 @@ any submission produced with little to no meaningful human review, understanding
 involvement - unless the project has an area explicitly designated for such
 contributions. If no such area exists, unattended contributions are forbidden.
 
+This applies to every interaction within gbdev, not only code: comments in conversations,
+issues, pull requests, reviews, discussions etc.
+Drive-by AI contributions and unattended AI interactions are treated as spam, even if AI 
+use is disclosed, and lead to a **permanent ban** from the gbdev organisation.
+
 Contributors are expected to follow the standard gbdev contribution process and community
 guidelines, as well as any project-specific guidelines or rules where applicable.
 
